@@ -3,3 +3,6 @@ This is index file
 for featurebranch this is the line of code
 
 adding this line for merge conflicts in main
+
+
+2nd line in main to check merge conflict
