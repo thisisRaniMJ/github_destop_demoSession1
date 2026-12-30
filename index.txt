@@ -1,3 +1,6 @@
 This is index file
 
 for featurebranch this is the line of code
+
+
+2nd attempt t merge work on merge conflict and check the rebase option and this is in the feature branch
